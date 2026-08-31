@@ -23,13 +23,13 @@ export const Footer: React.FC = () => {
           {/* Brand & Manifesto */}
           <div className="md:col-span-5 space-y-4">
             <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#5A7869]"></span>
+              <span className="w-2.5 h-2.5 rounded-full bg-[#185E43]"></span>
               <span className="font-display tracking-[0.22em] text-xl font-light uppercase text-[#2C2C2A]">
                 SEOIL ACADEMY
               </span>
             </div>
             <p className="text-xs sm:text-sm text-[#2C2C2A]/70 leading-relaxed max-w-sm font-normal">
-              서일아카데미는 정적인 파스텔 톤과 덜어냄의 미학을 통해 고유한 시각적 감각을 일깨우는 사진 예술 교육 기관 및 삼청동 기획 갤러리입니다.
+              서일아카데미는 명확한 색채 대비와 덜어냄의 미학을 통해 고유한 시각적 감각을 일깨우는 사진 예술 교육 기관 및 삼청동 기획 갤러리입니다.
             </p>
             <div className="text-xs text-[#8A8882] pt-2">
               <p>삼청동 서일 스페이스 · 현대미술관 인근</p>
@@ -44,22 +44,22 @@ export const Footer: React.FC = () => {
             </span>
             <ul className="space-y-2 text-xs text-[#2C2C2A]/80">
               <li>
-                <a href="#education" className="hover:text-[#5A7869] transition-colors">
+                <a href="#education" className="hover:text-[#185E43] transition-colors">
                   사진 입문 클래스
                 </a>
               </li>
               <li>
-                <a href="#education" className="hover:text-[#8C6877] transition-colors">
+                <a href="#education" className="hover:text-[#9B1D45] transition-colors">
                   파인아트 창작 심화
                 </a>
               </li>
               <li>
-                <a href="#education" className="hover:text-[#5C738E] transition-colors">
+                <a href="#education" className="hover:text-[#134B82] transition-colors">
                   디지털 암실 & 컬러
                 </a>
               </li>
               <li>
-                <a href="#education" className="hover:text-[#5A7869] transition-colors">
+                <a href="#education" className="hover:text-[#185E43] transition-colors">
                   작가 데뷔 멘토십
                 </a>
               </li>
@@ -72,22 +72,22 @@ export const Footer: React.FC = () => {
             </span>
             <ul className="space-y-2 text-xs text-[#2C2C2A]/80">
               <li>
-                <a href="#exhibitions" className="hover:text-[#8C6877] transition-colors">
+                <a href="#exhibitions" className="hover:text-[#9B1D45] transition-colors">
                   현재 기획전
                 </a>
               </li>
               <li>
-                <a href="#exhibitions" className="hover:text-[#8C6877] transition-colors">
+                <a href="#exhibitions" className="hover:text-[#9B1D45] transition-colors">
                   수강생 특별전
                 </a>
               </li>
               <li>
-                <a href="#consulting" className="hover:text-[#5C738E] transition-colors">
+                <a href="#consulting" className="hover:text-[#134B82] transition-colors">
                   1:1 포트폴리오 크리틱
                 </a>
               </li>
               <li>
-                <a href="#consulting" className="hover:text-[#5C738E] transition-colors">
+                <a href="#consulting" className="hover:text-[#134B82] transition-colors">
                   도록 출판 기획
                 </a>
               </li>
@@ -104,8 +104,8 @@ export const Footer: React.FC = () => {
             </p>
 
             {subscribed ? (
-              <div className="p-3 bg-[#E2ECE9] border border-[#CBDCD6] text-xs text-[#476556] flex items-center gap-2 font-mono">
-                <CheckCircle2 className="w-4 h-4 text-[#5A7869]" />
+              <div className="p-3 bg-[#D1EAE0] border border-[#8CCDB3] text-xs text-[#0D4530] flex items-center gap-2 font-mono">
+                <CheckCircle2 className="w-4 h-4 text-[#185E43]" />
                 <span>뉴스레터 구독이 완료되었습니다.</span>
               </div>
             ) : (

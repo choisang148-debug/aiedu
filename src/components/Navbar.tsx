@@ -48,7 +48,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="group flex flex-col items-start focus:outline-none"
         >
           <div className="flex items-center gap-2.5">
-            <span className="w-2 h-2 bg-[#5A7869] transition-transform duration-300 group-hover:scale-125"></span>
+            <span className="w-2.5 h-2.5 bg-[#185E43] transition-transform duration-300 group-hover:scale-125"></span>
             <span className="font-display tracking-[0.3em] text-xl sm:text-2xl font-light text-[#2C2C2A] uppercase">
               SEOIL ACADEMY
             </span>
@@ -69,14 +69,14 @@ export const Navbar: React.FC<NavbarProps> = ({
                 href={link.href}
                 className={`transition-colors relative py-1 ${
                   isActive
-                    ? 'text-[#5A7869]'
-                    : 'text-[#2C2C2A]/80 hover:text-[#5A7869]'
+                    ? 'text-[#185E43] font-semibold'
+                    : 'text-[#2C2C2A]/80 hover:text-[#185E43]'
                 }`}
               >
                 <span>{link.labelEn}</span>
                 <span className="ml-1 text-[10px] tracking-normal font-light opacity-60">({link.label})</span>
                 {isActive && (
-                  <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#5A7869]"></span>
+                  <span className="absolute bottom-0 left-0 w-full h-[2px] bg-[#185E43]"></span>
                 )}
               </a>
             );
@@ -88,7 +88,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             id="nav-consult-cta-btn"
             onClick={() => onOpenConsulting()}
-            className="px-5 py-2.5 bg-[#E8EEF5] text-[#2C2C2A] text-[11px] uppercase tracking-widest font-medium border border-[#D5E1ED] hover:bg-[#D9E4F0] transition-all"
+            className="px-5 py-2.5 bg-[#D8E6F7] text-[#0A3158] text-[11px] uppercase tracking-widest font-medium border border-[#9CC2ED] hover:bg-[#BFD6F2] transition-all"
           >
             Consulting
           </button>
@@ -106,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <button
           id="mobile-menu-toggle-btn"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="lg:hidden p-2 text-[#2C2C2A] border border-[#E5E0D8] bg-white hover:bg-[#E2ECE9]/50 transition-colors"
+          className="lg:hidden p-2 text-[#2C2C2A] border border-[#E5E0D8] bg-white hover:bg-[#D1EAE0]/50 transition-colors"
           aria-label="Toggle navigation menu"
         >
           {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -126,7 +126,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 id={`mobile-nav-${link.id}`}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between py-2.5 border-b border-[#E5E0D8] text-[#2C2C2A] hover:text-[#5A7869]"
+                className="flex items-center justify-between py-2.5 border-b border-[#E5E0D8] text-[#2C2C2A] hover:text-[#185E43]"
               >
                 <div>
                   <span className="block text-[11px] uppercase tracking-widest font-medium text-[#2C2C2A]">
@@ -145,7 +145,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   setMobileMenuOpen(false);
                   onOpenConsulting();
                 }}
-                className="w-full py-3 text-[11px] uppercase tracking-widest font-medium text-[#2C2C2A] bg-[#E8EEF5] border border-[#D5E1ED] text-center"
+                className="w-full py-3 text-[11px] uppercase tracking-widest font-medium text-[#0A3158] bg-[#D8E6F7] border border-[#9CC2ED] text-center"
               >
                 Consulting
               </button>

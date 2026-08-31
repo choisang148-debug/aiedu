@@ -64,10 +64,10 @@ export const ExhibitionLightboxModal: React.FC<ExhibitionLightboxModalProps> = (
           <div className="space-y-6">
             {/* Status & Category */}
             <div className="flex items-center gap-2">
-              <span className="px-2.5 py-1 text-[10px] font-mono font-medium tracking-wider uppercase bg-[#E2ECE9] text-[#476556] border border-[#CBDCD6]">
+              <span className="px-2.5 py-1 text-[10px] font-mono font-bold tracking-wider uppercase bg-[#D1EAE0] text-[#0D4530] border border-[#8CCDB3]">
                 {exhibition.statusLabel}
               </span>
-              <span className="px-2.5 py-1 text-[10px] font-mono font-medium tracking-wider uppercase bg-[#F3E8EE] text-[#8C6877] border border-[#E8D9E0]">
+              <span className="px-2.5 py-1 text-[10px] font-mono font-bold tracking-wider uppercase bg-[#FADCE6] text-[#780A2E] border border-[#E8A5BD]">
                 {exhibition.category}
               </span>
             </div>
@@ -93,7 +93,7 @@ export const ExhibitionLightboxModal: React.FC<ExhibitionLightboxModalProps> = (
 
             {/* Exhibition Period & Location */}
             <div className="bg-[#FAF7F2] p-4 border border-[#E5E0D8] space-y-2 text-xs text-[#2C2C2A]">
-              <div className="flex items-center gap-2 text-[#5A7869]">
+              <div className="flex items-center gap-2 text-[#185E43] font-semibold">
                 <Calendar className="w-4 h-4 shrink-0" />
                 <span className="font-medium">{exhibition.period}</span>
               </div>
@@ -112,7 +112,7 @@ export const ExhibitionLightboxModal: React.FC<ExhibitionLightboxModalProps> = (
               <span className="text-[10px] font-mono font-semibold tracking-widest uppercase text-[#8A8882] block mb-2">
                 ARTIST STATEMENT (작가 노트)
               </span>
-              <blockquote className="text-xs sm:text-sm text-[#2C2C2A]/85 italic leading-relaxed pl-4 border-l-2 border-[#5A7869] py-1 bg-[#FBF9F5] p-3 font-serif">
+              <blockquote className="text-xs sm:text-sm text-[#2C2C2A]/85 italic leading-relaxed pl-4 border-l-2 border-[#185E43] py-1 bg-[#FBF9F5] p-3 font-serif">
                 "{exhibition.artistStatement}"
               </blockquote>
             </div>

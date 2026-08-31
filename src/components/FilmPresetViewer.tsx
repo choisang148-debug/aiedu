@@ -22,14 +22,14 @@ export const FilmPresetViewer: React.FC = () => {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <div className="text-[11px] uppercase tracking-[0.2em] text-[#5A7869] font-medium mb-3">
-              04. Color Recipe & Pastel Tone Science
+            <div className="text-[11px] uppercase tracking-[0.2em] text-[#185E43] font-medium mb-3">
+              04. Color Recipe & Signature Tone Science
             </div>
             <h2 className="text-3xl sm:text-4xl font-light text-[#2C2C2A] tracking-tight font-serif-title">
-              서일아카데미 파스텔 톤 컬러 레시피
+              서일아카데미 시그니처 톤 & 컬러 레시피
             </h2>
             <p className="text-xs sm:text-sm text-[#2C2C2A]/75 mt-2 font-normal max-w-xl leading-relaxed">
-              빛의 미세한 온도를 정돈하는 서일아카데미 고유의 파스텔 컬러 사이언스.
+              빛의 미세한 온도를 정돈하고 색채 대비를 극대화하는 서일아카데미 고유의 컬러 사이언스.
               수강생들에게 무상 제공되는 시그니처 프리셋 프로파일의 톤 커브와 컬러 하모니를 미리 살펴보세요.
             </p>
           </div>
@@ -66,7 +66,7 @@ export const FilmPresetViewer: React.FC = () => {
               />
               <div className="absolute bottom-3 left-3 right-3 bg-white/95 p-3 border border-[#E5E0D8] flex items-center justify-between text-xs">
                 <span className="font-medium text-[#2C2C2A]">{recipe.name}</span>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[#5A7869] bg-[#E2ECE9] px-2 py-0.5 border border-[#CBDCD6]">
+                <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#0D4530] bg-[#D1EAE0] px-2 py-0.5 border border-[#8CCDB3]">
                   {recipe.moodTag}
                 </span>
               </div>
@@ -99,8 +99,8 @@ export const FilmPresetViewer: React.FC = () => {
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#FAF7F2] border border-[#E5E0D8] text-[10px] font-mono text-[#8A8882] uppercase tracking-wider mb-3">
-                <Sliders className="w-3 h-3 text-[#5A7869]" />
-                <span>PROFILE: XMP / ICC PASTEL CALIBRATION GRADE</span>
+                <Sliders className="w-3 h-3 text-[#185E43]" />
+                <span>PROFILE: XMP / ICC HIGH-CONTRAST CALIBRATION GRADE</span>
               </div>
 
               <h3 className="text-2xl font-light text-[#2C2C2A] font-serif-title">
@@ -136,13 +136,13 @@ export const FilmPresetViewer: React.FC = () => {
 
             {/* Note on Education Download */}
             <div className="mt-8 pt-4 border-t border-[#E5E0D8] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#2C2C2A]/70">
-              <span className="flex items-center gap-1.5 text-[#5A7869]">
+              <span className="flex items-center gap-1.5 text-[#185E43] font-medium">
                 <Sparkles className="w-4 h-4" />
                 <span>'디지털 암실' 및 '파인아트' 수강 시 전용 프리셋 번들 5종 증정</span>
               </span>
               <a
                 href="#education"
-                className="text-[11px] uppercase font-mono tracking-wider text-[#2C2C2A] font-medium underline underline-offset-4 hover:text-[#5A7869]"
+                className="text-[11px] uppercase font-mono tracking-wider text-[#2C2C2A] font-medium underline underline-offset-4 hover:text-[#185E43]"
               >
                 View Relevant Courses →
               </a>

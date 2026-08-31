@@ -81,7 +81,7 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
       <div className="max-w-7xl mx-auto px-6 sm:px-10">
         {/* Section Header */}
         <div className="max-w-3xl mb-12">
-          <div className="text-[11px] uppercase tracking-[0.2em] text-[#5C738E] font-medium mb-3">
+          <div className="text-[11px] uppercase tracking-[0.2em] text-[#134B82] font-medium mb-3">
             03. Advisory & 1:1 Directing
           </div>
           <h2 className="text-3xl sm:text-4xl font-light text-[#2C2C2A] tracking-tight font-serif-title">
@@ -117,12 +117,12 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                 <div>
                   <div className="flex items-center justify-between mb-4 pb-3 border-b border-black/5">
                     <span
-                      className="text-[10px] font-mono font-semibold tracking-widest uppercase px-2 py-0.5 bg-white border border-[#E5E0D8]"
+                      className="text-[10px] font-mono font-bold tracking-widest uppercase px-2 py-0.5 bg-white border border-[#E5E0D8]"
                       style={{ color: pkg.badgeTextColor }}
                     >
                       {pkg.badgeNumber}
                     </span>
-                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#2C2C2A]/60">
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#2C2C2A]/70 font-medium">
                       {pkg.leadTime}
                     </span>
                   </div>
@@ -130,22 +130,22 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                   <h3 className="text-xl sm:text-2xl font-light text-[#2C2C2A] font-serif-title">
                     {pkg.title}
                   </h3>
-                  <p className="text-[10px] uppercase tracking-widest text-[#2C2C2A]/60 font-mono mt-0.5">
+                  <p className="text-[10px] uppercase tracking-widest text-[#2C2C2A]/70 font-mono mt-0.5">
                     {pkg.titleEn}
                   </p>
 
-                  <p className="text-xs text-[#2C2C2A]/80 mt-3 leading-relaxed font-light">
+                  <p className="text-xs text-[#2C2C2A]/85 mt-3 leading-relaxed font-normal">
                     {pkg.description}
                   </p>
 
                   {/* Deliverables List */}
                   <div className="mt-5 space-y-1.5 pt-4 border-t border-black/10">
-                    <span className="text-[10px] font-mono font-semibold uppercase tracking-wider text-[#5C738E] block mb-2">
+                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#134B82] block mb-2">
                       KEY DELIVERABLES
                     </span>
                     {pkg.deliverables.map((item, idx) => (
                       <div key={idx} className="flex items-start gap-2 text-xs text-[#2C2C2A]/85">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#5C738E] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#134B82] shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </div>
                     ))}
@@ -182,7 +182,7 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
         >
           <div className="flex flex-col md:flex-row md:items-center justify-between pb-6 border-b border-[#E5E0D8] gap-4">
             <div>
-              <div className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#5C738E] font-medium mb-1">
+              <div className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#134B82] font-semibold mb-1">
                 Interactive Advisory Cost Estimator
               </div>
               <h3 className="text-2xl font-light text-[#2C2C2A] font-serif-title">
@@ -194,8 +194,8 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
             </div>
 
             {discountRate > 0 && (
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#E2ECE9] text-[#476556] text-xs font-mono font-medium border border-[#CBDCD6] self-start md:self-auto">
-                <Sparkles className="w-4 h-4 text-[#5A7869]" />
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#D1EAE0] text-[#0D4530] text-xs font-mono font-semibold border border-[#8CCDB3] self-start md:self-auto">
+                <Sparkles className="w-4 h-4 text-[#185E43]" />
                 <span>다회차 패키지 {discountRate}% 특별 지원 혜택 적용 중</span>
               </div>
             )}
@@ -208,10 +208,10 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <label className="text-xs uppercase tracking-wider font-mono font-semibold text-[#2C2C2A] flex items-center gap-2">
-                    <Sliders className="w-4 h-4 text-[#5C738E]" />
+                    <Sliders className="w-4 h-4 text-[#134B82]" />
                     <span>01. 컨설팅 진행 회차 (SESSIONS)</span>
                   </label>
-                  <span className="text-xs font-mono font-medium text-[#5C738E] bg-[#E8EEF5] px-3 py-1 border border-[#D5E1ED]">
+                  <span className="text-xs font-mono font-semibold text-[#0A3158] bg-[#D8E6F7] px-3 py-1 border border-[#9CC2ED]">
                     {sessionsCount} SESSIONS (회당 90~120분)
                   </span>
                 </div>
@@ -225,7 +225,7 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                   step="1"
                   value={sessionsCount}
                   onChange={(e) => setSessionsCount(parseInt(e.target.value))}
-                  className="w-full h-2 bg-[#E2ECE9] appearance-none cursor-pointer accent-[#5C738E]"
+                  className="w-full h-2 bg-[#D8E6F7] appearance-none cursor-pointer accent-[#134B82]"
                 />
 
                 <div className="flex justify-between text-[10px] text-[#8A8882] mt-2 font-mono">
@@ -250,12 +250,12 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                         onClick={() => setSelectedMentorId(m.id)}
                         className={`cursor-pointer p-3.5 border transition-all text-left ${
                           isMSelected
-                            ? 'bg-[#E8EEF5] border-[#2C2C2A] text-[#2C2C2A]'
+                            ? 'bg-[#D8E6F7] border-[#134B82] text-[#0A3158]'
                             : 'bg-[#FAF7F2] border-[#E5E0D8] hover:bg-white text-[#2C2C2A]/80'
                         }`}
                       >
                         <div className="flex items-center justify-between">
-                          <span className="text-[10px] font-mono font-semibold text-[#5C738E] bg-white px-2 py-0.5 border border-[#D5E1ED]">
+                          <span className="text-[10px] font-mono font-semibold text-[#0A3158] bg-white px-2 py-0.5 border border-[#9CC2ED]">
                             {m.badge}
                           </span>
                         </div>
@@ -301,7 +301,7 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                             </span>
                           </div>
                           <p className="text-[11px] text-[#8A8882] mt-0.5 font-light">{opt.desc}</p>
-                          <span className="text-[11px] font-mono font-medium text-[#5A7869] mt-1 block">
+                          <span className="text-[11px] font-mono font-semibold text-[#185E43] mt-1 block">
                             +{opt.price.toLocaleString()} KRW
                           </span>
                         </div>
@@ -319,7 +319,7 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                   <span className="text-[10px] font-mono font-semibold uppercase tracking-wider text-[#8A8882]">
                     QUOTE SUMMARY
                   </span>
-                  <span className="text-[10px] font-mono text-[#5C738E]">VAT INCLUDED</span>
+                  <span className="text-[10px] font-mono font-semibold text-[#134B82]">VAT INCLUDED</span>
                 </div>
 
                 {/* Itemized list */}
@@ -348,7 +348,7 @@ export const ConsultingSection: React.FC<ConsultingSectionProps> = ({
                   </div>
 
                   {discountAmount > 0 && (
-                    <div className="flex justify-between text-[#5A7869] font-mono bg-[#E2ECE9]/60 p-2 border border-[#CBDCD6]">
+                    <div className="flex justify-between text-[#0D4530] font-mono font-medium bg-[#D1EAE0] p-2 border border-[#8CCDB3]">
                       <span>다회차 패키지 지원 ({discountRate}%)</span>
                       <span>-{discountAmount.toLocaleString()}원</span>
                     </div>

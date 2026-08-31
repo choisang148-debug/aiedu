@@ -71,7 +71,7 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
             </div>
             <div className="bg-white/70 p-3 border border-[#CBDCD6]/60">
               <span className="text-[#8A8882] block text-[10px] font-mono uppercase tracking-wider">CAPACITY</span>
-              <span className="font-medium mt-0.5 block text-[#5A7869]">
+              <span className="font-semibold mt-0.5 block text-[#185E43]">
                 최대 {educationClass.capacity}명 (잔여 {educationClass.remainingSeats}석)
               </span>
             </div>
@@ -104,7 +104,7 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
                   <h4 className="text-sm font-medium text-[#2C2C2A]">
                     {educationClass.instructor.name}
                   </h4>
-                  <p className="text-[11px] text-[#5A7869] font-mono">
+                  <p className="text-[11px] text-[#185E43] font-mono font-semibold">
                     {educationClass.instructor.role}
                   </p>
                 </div>
@@ -122,7 +122,7 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {educationClass.highlights.map((h, i) => (
                   <div key={i} className="flex items-start gap-2 text-xs text-[#2C2C2A]/85 font-light">
-                    <CheckCircle2 className="w-4 h-4 text-[#5A7869] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#185E43] shrink-0 mt-0.5" />
                     <span>{h}</span>
                   </div>
                 ))}
@@ -134,7 +134,7 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
           <div>
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-light text-[#2C2C2A] font-serif-title flex items-center gap-2">
-                <Calendar className="w-4 h-4 text-[#5A7869]" />
+                <Calendar className="w-4 h-4 text-[#185E43]" />
                 주차별 상세 커리큘럼
               </h3>
               <span className="text-[11px] font-mono text-[#8A8882]">TOTAL {educationClass.curriculum.length} WEEKS</span>
@@ -148,21 +148,21 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
                 >
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
                     <div className="flex items-center gap-2.5">
-                      <span className="w-6 h-6 bg-[#E2ECE9] text-[#476556] text-[11px] font-mono font-semibold flex items-center justify-center border border-[#CBDCD6]">
+                      <span className="w-6 h-6 bg-[#D1EAE0] text-[#0D4530] text-[11px] font-mono font-bold flex items-center justify-center border border-[#8CCDB3]">
                         {weekItem.week}
                       </span>
                       <h4 className="text-sm font-medium text-[#2C2C2A]">
                         {weekItem.title}
                       </h4>
                     </div>
-                    <span className="text-xs text-[#5A7869] font-medium pl-8 sm:pl-0 font-mono text-[11px]">
+                    <span className="text-xs text-[#185E43] font-semibold pl-8 sm:pl-0 font-mono text-[11px]">
                       FOCUS: {weekItem.focus}
                     </span>
                   </div>
                   <p className="text-xs text-[#2C2C2A]/75 mt-2 pl-8 leading-relaxed font-light">
                     {weekItem.description}
                   </p>
-                  <div className="mt-2.5 pl-8 text-[11px] text-[#8C6877] bg-[#F3E8EE]/40 p-2 border border-[#E8D9E0] flex items-center gap-1.5 font-light">
+                  <div className="mt-2.5 pl-8 text-[11px] text-[#780A2E] bg-[#FADCE6] p-2 border border-[#E8A5BD] flex items-center gap-1.5 font-medium">
                     <Sparkles className="w-3.5 h-3.5 shrink-0" />
                     <span>실습 과제: {weekItem.practicalWork}</span>
                   </div>
@@ -181,7 +181,7 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
                 {educationClass.equipmentProvided.join(' · ')}
               </p>
             </div>
-            <div className="flex items-center gap-2 text-xs text-[#5A7869] shrink-0 font-mono text-[11px]">
+            <div className="flex items-center gap-2 text-xs text-[#185E43] font-semibold shrink-0 font-mono text-[11px]">
               <ShieldCheck className="w-4 h-4" />
               <span>LIMITED ENROLLMENT</span>
             </div>
@@ -193,7 +193,7 @@ export const CurriculumModal: React.FC<CurriculumModalProps> = ({
           <div>
             <span className="text-[11px] font-mono text-[#8A8882]">TUITION (INCL. VAT)</span>
             <p className="text-sm font-medium text-[#2C2C2A]">
-              수강료 <span className="text-base font-mono font-bold text-[#5A7869]">{educationClass.tuitionDisplay}</span>
+              수강료 <span className="text-base font-mono font-bold text-[#185E43]">{educationClass.tuitionDisplay}</span>
             </p>
           </div>
 

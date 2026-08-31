@@ -57,14 +57,14 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
         <button
           id="close-reg-modal-btn"
           onClick={handleResetAndClose}
-          className="absolute top-5 right-5 w-8 h-8 bg-white text-[#2C2C2A] flex items-center justify-center hover:bg-[#E2ECE9] transition-colors border border-[#E5E0D8]"
+          className="absolute top-5 right-5 w-8 h-8 bg-white text-[#2C2C2A] flex items-center justify-center hover:bg-[#D1EAE0] transition-colors border border-[#E5E0D8]"
         >
           <X className="w-4 h-4" />
         </button>
 
         {isSubmitted ? (
           <div className="py-8 text-center space-y-4">
-            <div className="w-14 h-14 bg-[#E2ECE9] text-[#5A7869] flex items-center justify-center mx-auto mb-4 border border-[#CBDCD6]">
+            <div className="w-14 h-14 bg-[#D1EAE0] text-[#0D4530] flex items-center justify-center mx-auto mb-4 border border-[#8CCDB3]">
               <CheckCircle2 className="w-7 h-7" />
             </div>
             <h3 className="text-2xl font-light text-[#2C2C2A] font-serif-title">
@@ -78,7 +78,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
             <div className="bg-white p-5 border border-[#E5E0D8] max-w-md mx-auto text-left text-xs text-[#2C2C2A] space-y-2 mt-4">
               <div className="flex justify-between border-b border-[#E5E0D8] pb-2">
                 <span className="text-[#8A8882] font-mono uppercase text-[10px]">SELECTED COURSE</span>
-                <span className="font-medium text-[#5A7869]">{currentClass.title}</span>
+                <span className="font-medium text-[#185E43]">{currentClass.title}</span>
               </div>
               <div className="flex justify-between border-b border-[#E5E0D8] pb-2">
                 <span className="text-[#8A8882] font-mono uppercase text-[10px]">SCHEDULE</span>
@@ -104,7 +104,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
         ) : (
           <form onSubmit={handleSubmit} className="space-y-6">
             <div>
-              <div className="text-[10px] uppercase font-mono tracking-[0.2em] text-[#476556] font-medium mb-1">
+              <div className="text-[10px] uppercase font-mono tracking-[0.2em] text-[#185E43] font-semibold mb-1">
                 Class Enrollment Form
               </div>
               <h2 className="text-2xl font-light text-[#2C2C2A] font-serif-title">

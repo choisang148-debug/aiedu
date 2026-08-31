@@ -10,40 +10,40 @@ export const QuickJumpCards: React.FC<QuickJumpCardsProps> = ({ onNavigate }) =>
     {
       id: 'education',
       badge: '01. Class',
-      badgeColor: 'text-[#5A7869]',
+      badgeColor: 'text-[#0D4530]',
       title: '사진 교육',
       titleEn: 'Photography Education',
-      desc: '기초 메커니즘부터 정예 작가 멘토십까지, 파스텔 감성의 커리큘럼.',
-      bgColor: 'bg-[#E2ECE9]/50 hover:bg-[#E2ECE9]',
-      borderColor: 'border-[#CBDCD6]',
+      desc: '기초 메커니즘부터 정예 작가 멘토십까지, 깊이 있는 색채 감성의 커리큘럼.',
+      bgColor: 'bg-[#D1EAE0]/70 hover:bg-[#D1EAE0]',
+      borderColor: 'border-[#8CCDB3]',
       icon: BookOpen,
-      iconColor: 'text-[#5A7869]',
+      iconColor: 'text-[#185E43]',
       highlight: '5대 정규 클래스 · 소수 정예 6~8인',
     },
     {
       id: 'exhibitions',
       badge: '02. Gallery',
-      badgeColor: 'text-[#8C6877]',
+      badgeColor: 'text-[#6E0D2C]',
       title: '기획 전시',
       titleEn: 'Curated Exhibitions',
       desc: '삼청동 서일 스페이스의 현재 기획전 및 디지털 라이트박스 아카이브.',
-      bgColor: 'bg-[#F3E8EE]/50 hover:bg-[#F3E8EE]',
-      borderColor: 'border-[#E5D2DC]',
+      bgColor: 'bg-[#FAD6DF]/70 hover:bg-[#FAD6DF]',
+      borderColor: 'border-[#F0A2B9]',
       icon: Image,
-      iconColor: 'text-[#8C6877]',
+      iconColor: 'text-[#9B1D45]',
       highlight: '현재 전시 2건 · 수강생 특별전 아카이브',
     },
     {
       id: 'consulting',
       badge: '03. Advisory',
-      badgeColor: 'text-[#5C738E]',
+      badgeColor: 'text-[#0A3158]',
       title: '사진 컨설팅',
       titleEn: '1:1 Visual Advisory',
       desc: '1:1 작가 데뷔, 도록 출판, 스튜디오 디렉팅 맞춤 솔루션.',
-      bgColor: 'bg-[#E8EEF5]/50 hover:bg-[#E8EEF5]',
-      borderColor: 'border-[#D5E1ED]',
+      bgColor: 'bg-[#D8E6F7]/70 hover:bg-[#D8E6F7]',
+      borderColor: 'border-[#9CC2ED]',
       icon: Sparkles,
-      iconColor: 'text-[#5C738E]',
+      iconColor: 'text-[#134B82]',
       highlight: '실시간 견적 계산기 · 1:1 맞춤 견적',
     },
   ];
@@ -59,11 +59,11 @@ export const QuickJumpCards: React.FC<QuickJumpCardsProps> = ({ onNavigate }) =>
                 key={card.id}
                 id={`quick-card-${card.id}`}
                 onClick={() => onNavigate(card.id)}
-                className={`group cursor-pointer p-6 sm:p-8 transition-all duration-300 border ${card.bgColor} ${card.borderColor} flex flex-col justify-between hover:border-[#2C2C2A]/60 shadow-[0_2px_10px_rgba(0,0,0,0.02)]`}
+                className={`group cursor-pointer p-6 sm:p-8 transition-all duration-300 border ${card.bgColor} ${card.borderColor} flex flex-col justify-between hover:border-[#2C2C2A] shadow-[0_2px_10px_rgba(0,0,0,0.02)]`}
               >
                 <div>
                   <div className="flex items-center justify-between pb-4 border-b border-black/5">
-                    <span className={`text-[10px] uppercase tracking-[0.2em] font-mono font-semibold ${card.badgeColor}`}>
+                    <span className={`text-[10px] uppercase tracking-[0.2em] font-mono font-bold ${card.badgeColor}`}>
                       {card.badge}
                     </span>
                     <div className="w-7 h-7 bg-white/90 border border-[#E5E0D8] flex items-center justify-center transition-transform duration-300 group-hover:rotate-45">
@@ -85,7 +85,7 @@ export const QuickJumpCards: React.FC<QuickJumpCardsProps> = ({ onNavigate }) =>
 
                 <div className="mt-8 pt-4 border-t border-black/5 flex items-center justify-between text-xs text-[#2C2C2A]/70">
                   <span className="text-[11px] font-light text-[#8A8882]">{card.highlight}</span>
-                  <span className="text-[11px] font-medium uppercase tracking-wider text-[#2C2C2A] flex items-center gap-1 group-hover:text-[#5A7869] transition-colors">
+                  <span className="text-[11px] font-medium uppercase tracking-wider text-[#2C2C2A] flex items-center gap-1 group-hover:text-[#185E43] transition-colors">
                     <span>EXPLORE</span>
                     <span className="font-mono text-xs">→</span>
                   </span>

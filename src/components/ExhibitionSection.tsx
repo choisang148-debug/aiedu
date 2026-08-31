@@ -33,7 +33,7 @@ export const ExhibitionSection: React.FC<ExhibitionSectionProps> = ({
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <div className="text-[11px] uppercase tracking-[0.2em] text-[#8C6877] font-medium mb-3">
+            <div className="text-[11px] uppercase tracking-[0.2em] text-[#9B1D45] font-medium mb-3">
               02. Gallery & Curated Exhibitions
             </div>
             <h2 className="text-3xl sm:text-4xl font-light text-[#2C2C2A] tracking-tight font-serif-title">
@@ -92,7 +92,7 @@ export const ExhibitionSection: React.FC<ExhibitionSectionProps> = ({
                     />
                     <div className="absolute inset-0 bg-black/10 group-hover:bg-black/25 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
                       <span className="px-4 py-2 bg-white/95 text-[#2C2C2A] text-[11px] uppercase tracking-widest font-medium border border-[#E5E0D8] flex items-center gap-1.5 shadow-md">
-                        <Eye className="w-3.5 h-3.5 text-[#8C6877]" />
+                        <Eye className="w-3.5 h-3.5 text-[#9B1D45]" />
                         <span>View Details</span>
                       </span>
                     </div>
@@ -109,10 +109,10 @@ export const ExhibitionSection: React.FC<ExhibitionSectionProps> = ({
                   <div className="mt-5">
                     <div className="flex items-center justify-between text-[11px] text-[#8A8882] font-mono">
                       <span>{exhibit.artist} ({exhibit.artistEn})</span>
-                      <span className="text-[#8C6877] font-semibold">{exhibit.category}</span>
+                      <span className="text-[#9B1D45] font-semibold">{exhibit.category}</span>
                     </div>
 
-                    <h3 className="text-xl sm:text-2xl font-light text-[#2C2C2A] mt-1.5 font-serif-title group-hover:text-[#8C6877] transition-colors">
+                    <h3 className="text-xl sm:text-2xl font-light text-[#2C2C2A] mt-1.5 font-serif-title group-hover:text-[#9B1D45] transition-colors">
                       {exhibit.title}
                     </h3>
                     <p className="text-[10px] uppercase tracking-widest text-[#8A8882] font-mono">
@@ -128,7 +128,7 @@ export const ExhibitionSection: React.FC<ExhibitionSectionProps> = ({
                 {/* Bottom Date & Location */}
                 <div className="mt-5 pt-4 border-t border-[#E5E0D8] flex items-center justify-between text-xs text-[#2C2C2A]/70 font-mono">
                   <div className="flex items-center gap-1 text-[11px]">
-                    <Calendar className="w-3.5 h-3.5 text-[#8C6877]" />
+                    <Calendar className="w-3.5 h-3.5 text-[#9B1D45]" />
                     <span>{exhibit.period}</span>
                   </div>
                   <span className="text-[11px] font-light text-[#8A8882]">
@@ -143,7 +143,7 @@ export const ExhibitionSection: React.FC<ExhibitionSectionProps> = ({
         {/* Gallery Visiting Info Strip */}
         <div className="mt-12 bg-white p-6 sm:p-8 border border-[#E5E0D8] flex flex-col md:flex-row items-center justify-between gap-6 shadow-[0_2px_10px_rgba(0,0,0,0.02)]">
           <div className="space-y-1 text-center md:text-left">
-            <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#8C6877] font-semibold">
+            <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#9B1D45] font-semibold">
               Samcheong Gallery Space
             </span>
             <h4 className="text-lg font-light text-[#2C2C2A] font-serif-title">
@@ -156,10 +156,10 @@ export const ExhibitionSection: React.FC<ExhibitionSectionProps> = ({
 
           <button
             onClick={() => onBookVisit('삼청동 서일 스페이스 상설 및 기획전')}
-            className="px-6 py-3 bg-[#F3E8EE] hover:bg-[#E8D9E1] text-[#2C2C2A] text-[11px] uppercase tracking-widest font-medium transition-colors border border-[#E5D2DC] flex items-center gap-2 shrink-0"
+            className="px-6 py-3 bg-[#FAD6DF] hover:bg-[#F5BFCF] text-[#6E0D2C] text-[11px] uppercase tracking-widest font-semibold transition-colors border border-[#F0A2B9] flex items-center gap-2 shrink-0"
           >
             <span>Book Visit</span>
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#8C6877]" />
+            <ArrowUpRight className="w-3.5 h-3.5 text-[#9B1D45]" />
           </button>
         </div>
       </div>

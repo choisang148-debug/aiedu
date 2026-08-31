@@ -8,7 +8,7 @@ export const SpaceInfoSection: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 sm:px-10">
         {/* Header */}
         <div className="max-w-3xl mb-12">
-          <div className="text-[11px] uppercase tracking-[0.2em] text-[#5A7869] font-medium mb-3">
+          <div className="text-[11px] uppercase tracking-[0.2em] text-[#185E43] font-medium mb-3">
             05. Architecture & Studio Facilities
           </div>
           <h2 className="text-3xl sm:text-4xl font-light text-[#2C2C2A] tracking-tight font-serif-title">
@@ -51,7 +51,7 @@ export const SpaceInfoSection: React.FC = () => {
                 {facility.details.map((d, idx) => (
                   <span
                     key={idx}
-                    className="text-[10px] font-mono uppercase tracking-wider bg-[#FAF7F2] text-[#5A7869] px-2 py-0.5 border border-[#E5E0D8]"
+                    className="text-[10px] font-mono font-semibold uppercase tracking-wider bg-[#D1EAE0] text-[#0D4530] px-2 py-0.5 border border-[#8CCDB3]"
                   >
                     {d}
                   </span>
@@ -71,7 +71,7 @@ export const SpaceInfoSection: React.FC = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-[#2C2C2A]">
               <div className="bg-white p-4 border border-[#E5E0D8]">
-                <div className="flex items-center gap-2 text-[#5A7869] font-medium mb-1.5">
+                <div className="flex items-center gap-2 text-[#185E43] font-semibold mb-1.5">
                   <MapPin className="w-4 h-4" />
                   <span className="font-mono text-[11px] uppercase tracking-wider">주소 및 위치</span>
                 </div>
@@ -84,7 +84,7 @@ export const SpaceInfoSection: React.FC = () => {
               </div>
 
               <div className="bg-white p-4 border border-[#E5E0D8]">
-                <div className="flex items-center gap-2 text-[#5A7869] font-medium mb-1.5">
+                <div className="flex items-center gap-2 text-[#185E43] font-semibold mb-1.5">
                   <Clock className="w-4 h-4" />
                   <span className="font-mono text-[11px] uppercase tracking-wider">운영 시간</span>
                 </div>
@@ -97,7 +97,7 @@ export const SpaceInfoSection: React.FC = () => {
               </div>
 
               <div className="bg-white p-4 border border-[#E5E0D8]">
-                <div className="flex items-center gap-2 text-[#5A7869] font-medium mb-1.5">
+                <div className="flex items-center gap-2 text-[#185E43] font-semibold mb-1.5">
                   <Train className="w-4 h-4" />
                   <span className="font-mono text-[11px] uppercase tracking-wider">대중교통</span>
                 </div>
@@ -107,7 +107,7 @@ export const SpaceInfoSection: React.FC = () => {
               </div>
 
               <div className="bg-white p-4 border border-[#E5E0D8]">
-                <div className="flex items-center gap-2 text-[#5A7869] font-medium mb-1.5">
+                <div className="flex items-center gap-2 text-[#185E43] font-semibold mb-1.5">
                   <Car className="w-4 h-4" />
                   <span className="font-mono text-[11px] uppercase tracking-wider">주차 안내</span>
                 </div>
@@ -133,11 +133,11 @@ export const SpaceInfoSection: React.FC = () => {
 
               <div className="mt-5 space-y-2 text-xs text-[#2C2C2A]/85">
                 <div className="flex items-center gap-2.5 p-2.5 bg-[#FAF7F2] border border-[#E5E0D8]">
-                  <Phone className="w-3.5 h-3.5 text-[#5A7869]" />
+                  <Phone className="w-3.5 h-3.5 text-[#185E43]" />
                   <span className="font-mono text-[11px]">02-739-1840 (화~일 10:00 - 18:00)</span>
                 </div>
                 <div className="flex items-center gap-2.5 p-2.5 bg-[#FAF7F2] border border-[#E5E0D8]">
-                  <Mail className="w-3.5 h-3.5 text-[#5A7869]" />
+                  <Mail className="w-3.5 h-3.5 text-[#185E43]" />
                   <span className="font-mono text-[11px]">contact@seoil-academy.kr</span>
                 </div>
               </div>
@@ -148,9 +148,9 @@ export const SpaceInfoSection: React.FC = () => {
                 href="https://map.naver.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-full py-3 bg-[#E2ECE9] hover:bg-[#D3E3DF] text-[#2C2C2A] text-[11px] uppercase font-mono tracking-widest font-medium transition-colors flex items-center justify-center gap-2 border border-[#CBDCD6]"
+                className="w-full py-3 bg-[#D1EAE0] hover:bg-[#BFE0D2] text-[#0D4530] text-[11px] uppercase font-mono tracking-widest font-semibold transition-colors flex items-center justify-center gap-2 border border-[#8CCDB3]"
               >
-                <Navigation className="w-3.5 h-3.5 text-[#5A7869]" />
+                <Navigation className="w-3.5 h-3.5 text-[#185E43]" />
                 <span>Naver Map Navigation →</span>
               </a>
             </div>

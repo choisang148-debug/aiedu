@@ -32,7 +32,7 @@ export const EducationSection: React.FC<EducationSectionProps> = ({
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <div className="text-[11px] uppercase tracking-[0.2em] text-[#5A7869] font-medium mb-3">
+            <div className="text-[11px] uppercase tracking-[0.2em] text-[#185E43] font-medium mb-3">
               01. Curriculum & Education Programs
             </div>
             <h2 className="text-3xl sm:text-4xl font-light text-[#2C2C2A] tracking-tight font-serif-title">
@@ -83,17 +83,17 @@ export const EducationSection: React.FC<EducationSectionProps> = ({
                   <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-black/5">
                     <div className="flex items-center gap-2">
                       <span
-                        className="text-[10px] font-mono font-semibold tracking-widest uppercase px-2 py-0.5 bg-white border border-[#E5E0D8]"
+                        className="text-[10px] font-mono font-bold tracking-widest uppercase px-2 py-0.5 bg-white border border-[#E5E0D8]"
                         style={{ color: item.badgeTextColor }}
                       >
                         {item.badgeNumber}
                       </span>
-                      <span className="text-[10px] font-mono tracking-wider text-[#2C2C2A]/70 uppercase">
+                      <span className="text-[10px] font-mono font-medium tracking-wider text-[#2C2C2A]/80 uppercase">
                         {item.tag}
                       </span>
                     </div>
 
-                    <span className="text-[10px] font-mono tracking-wider uppercase px-2 py-0.5 bg-white text-[#5A7869] border border-[#CBDCD6]">
+                    <span className="text-[10px] font-mono font-semibold tracking-wider uppercase px-2 py-0.5 bg-white text-[#0D4530] border border-[#8CCDB3]">
                       SEATS: {item.remainingSeats}/{item.capacity}
                     </span>
                   </div>
@@ -102,21 +102,21 @@ export const EducationSection: React.FC<EducationSectionProps> = ({
                   <h3 className="text-xl sm:text-2xl font-light text-[#2C2C2A] font-serif-title group-hover:text-black transition-colors">
                     {item.title}
                   </h3>
-                  <p className="text-[10px] uppercase tracking-widest text-[#2C2C2A]/60 font-mono mt-0.5">
+                  <p className="text-[10px] uppercase tracking-widest text-[#2C2C2A]/70 font-mono mt-0.5">
                     {item.titleEn}
                   </p>
-                  <p className="text-xs font-normal text-[#2C2C2A]/80 mt-3 leading-relaxed">
+                  <p className="text-xs font-normal text-[#2C2C2A]/85 mt-3 leading-relaxed">
                     {item.shortDesc}
                   </p>
 
                   {/* Highlights Box */}
-                  <div className="mt-5 space-y-2 text-xs text-[#2C2C2A]/85 bg-white/70 p-3.5 border border-black/5">
+                  <div className="mt-5 space-y-2 text-xs text-[#2C2C2A]/85 bg-white/80 p-3.5 border border-black/5">
                     <div className="flex items-center gap-2">
-                      <Clock className="w-3.5 h-3.5 text-[#5A7869]" />
+                      <Clock className="w-3.5 h-3.5 text-[#185E43]" />
                       <span>{item.duration} · {item.schedule}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <User className="w-3.5 h-3.5 text-[#5A7869]" />
+                      <User className="w-3.5 h-3.5 text-[#185E43]" />
                       <span>멘토: {item.instructor.name} ({item.instructor.role})</span>
                     </div>
                   </div>
@@ -158,7 +158,7 @@ export const EducationSection: React.FC<EducationSectionProps> = ({
         {/* Bottom Academy Benefits Strip with Geometric 3-Grid */}
         <div className="mt-12 bg-white p-6 sm:p-8 border border-[#E5E0D8] grid grid-cols-1 sm:grid-cols-3 gap-6">
           <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4">
-            <div className="w-10 h-10 bg-[#E2ECE9] border border-[#CBDCD6] flex items-center justify-center text-[#5A7869] shrink-0 font-mono text-sm font-bold">
+            <div className="w-10 h-10 bg-[#D1EAE0] border border-[#8CCDB3] flex items-center justify-center text-[#0D4530] shrink-0 font-mono text-sm font-bold">
               01
             </div>
             <div>
@@ -170,7 +170,7 @@ export const EducationSection: React.FC<EducationSectionProps> = ({
           </div>
 
           <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4">
-            <div className="w-10 h-10 bg-[#F3E8EE] border border-[#E5D2DC] flex items-center justify-center text-[#8C6877] shrink-0 font-mono text-sm font-bold">
+            <div className="w-10 h-10 bg-[#FAD6DF] border border-[#F0A2B9] flex items-center justify-center text-[#6E0D2C] shrink-0 font-mono text-sm font-bold">
               02
             </div>
             <div>
@@ -182,7 +182,7 @@ export const EducationSection: React.FC<EducationSectionProps> = ({
           </div>
 
           <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4">
-            <div className="w-10 h-10 bg-[#E8EEF5] border border-[#D5E1ED] flex items-center justify-center text-[#5C738E] shrink-0 font-mono text-sm font-bold">
+            <div className="w-10 h-10 bg-[#D8E6F7] border border-[#9CC2ED] flex items-center justify-center text-[#0A3158] shrink-0 font-mono text-sm font-bold">
               03
             </div>
             <div>

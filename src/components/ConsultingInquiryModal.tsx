@@ -66,14 +66,14 @@ export const ConsultingInquiryModal: React.FC<ConsultingInquiryModalProps> = ({
         <button
           id="close-consulting-modal-btn"
           onClick={handleResetAndClose}
-          className="absolute top-5 right-5 w-8 h-8 bg-white text-[#2C2C2A] flex items-center justify-center hover:bg-[#E8EEF5] transition-colors border border-[#E5E0D8]"
+          className="absolute top-5 right-5 w-8 h-8 bg-white text-[#2C2C2A] flex items-center justify-center hover:bg-[#D8E6F7] transition-colors border border-[#E5E0D8]"
         >
           <X className="w-4 h-4" />
         </button>
 
         {isSubmitted ? (
           <div className="py-8 text-center space-y-4">
-            <div className="w-14 h-14 bg-[#E8EEF5] text-[#5C738E] flex items-center justify-center mx-auto mb-4 border border-[#D5E1ED]">
+            <div className="w-14 h-14 bg-[#D8E6F7] text-[#0A3158] flex items-center justify-center mx-auto mb-4 border border-[#9CC2ED]">
               <CheckCircle2 className="w-7 h-7" />
             </div>
             <h3 className="text-2xl font-light text-[#2C2C2A] font-serif-title">
@@ -87,7 +87,7 @@ export const ConsultingInquiryModal: React.FC<ConsultingInquiryModalProps> = ({
             <div className="bg-white p-5 border border-[#E5E0D8] max-w-md mx-auto text-left text-xs text-[#2C2C2A] space-y-2 mt-4">
               <div className="flex justify-between border-b border-[#E5E0D8] pb-2">
                 <span className="text-[#8A8882] font-mono uppercase text-[10px]">PACKAGE</span>
-                <span className="font-medium text-[#5C738E]">{pkg.title}</span>
+                <span className="font-medium text-[#134B82]">{pkg.title}</span>
               </div>
               <div className="flex justify-between border-b border-[#E5E0D8] pb-2">
                 <span className="text-[#8A8882] font-mono uppercase text-[10px]">SESSIONS & MENTOR</span>
@@ -117,7 +117,7 @@ export const ConsultingInquiryModal: React.FC<ConsultingInquiryModalProps> = ({
         ) : (
           <form onSubmit={handleSubmit} className="space-y-6">
             <div>
-              <div className="text-[10px] uppercase font-mono tracking-[0.2em] text-[#5C738E] font-medium mb-1">
+              <div className="text-[10px] uppercase font-mono tracking-[0.2em] text-[#134B82] font-semibold mb-1">
                 1:1 Advisory Booking
               </div>
               <h2 className="text-2xl font-light text-[#2C2C2A] font-serif-title">
@@ -129,10 +129,10 @@ export const ConsultingInquiryModal: React.FC<ConsultingInquiryModalProps> = ({
             </div>
 
             {/* Quote Summary Box */}
-            <div className="p-4 bg-[#E8EEF5]/70 border border-[#D5E1ED] text-xs space-y-1.5">
+            <div className="p-4 bg-[#D8E6F7]/80 border border-[#9CC2ED] text-xs space-y-1.5">
               <div className="flex justify-between font-medium text-[#2C2C2A]">
                 <span>{pkg.title} ({sessions}회차)</span>
-                <span className="font-mono text-sm text-[#5C738E]">{price.toLocaleString()} KRW</span>
+                <span className="font-mono text-sm text-[#0A3158] font-bold">{price.toLocaleString()} KRW</span>
               </div>
               <p className="text-[11px] text-[#2C2C2A]/70 font-mono uppercase tracking-wider">
                 ASSIGNED MENTOR: {mentor.name} ({mentor.role})

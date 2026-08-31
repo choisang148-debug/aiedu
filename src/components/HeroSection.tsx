@@ -18,34 +18,34 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-1',
     title: '삼청의 아침과 침묵의 벽',
-    subtitle: '자연광이 빚어낸 세이지 그린과 아이보리 섀도우',
+    subtitle: '선명한 자연광이 빚어낸 딥 에메랄드와 아이보리 섀도우',
     author: '윤서일 디렉터',
     image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85',
-    paletteTag: 'Muted Sage Tone',
-    paletteColor: '#5A7869',
-    badgeBg: '#E2ECE9',
+    paletteTag: 'Deep Emerald Tone',
+    paletteColor: '#0D4530',
+    badgeBg: '#D1EAE0',
     cameraInfo: 'Hasselblad 907X · 45mm · f/4.0 · 1/60s',
   },
   {
     id: 'slide-2',
     title: '서랍 속의 파스텔 온기',
-    subtitle: '기억의 질감을 투영하는 부드러운 더스티 로즈 필름',
+    subtitle: '기억의 질감을 투영하는 클래식 딥 카민 로즈 필름',
     author: '한예린 큐레이터',
     image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1600&q=85',
-    paletteTag: 'Dusty Rose Palette',
-    paletteColor: '#8C6877',
-    badgeBg: '#F3E8EE',
+    paletteTag: 'Carmine Rose Palette',
+    paletteColor: '#6E0D2C',
+    badgeBg: '#FAD6DF',
     cameraInfo: 'Mamiya 7 II · Portra 160 · 80mm · f/4.0',
   },
   {
     id: 'slide-3',
     title: '공간의 여백과 청량한 선',
-    subtitle: '미니멀한 직선미와 소프트 세룰리안의 조화',
+    subtitle: '미니멀한 직선미와 프러시안 사파이어의 짙은 대비',
     author: '민경훈 컬러리스트',
     image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1600&q=85',
-    paletteTag: 'Soft Cerulean Look',
-    paletteColor: '#5C738E',
-    badgeBg: '#E8EEF5',
+    paletteTag: 'Prussian Sapphire Look',
+    paletteColor: '#0A3158',
+    badgeBg: '#D8E6F7',
     cameraInfo: 'Leica SL2 · 35mm Summicron · f/2.8',
   },
 ];
@@ -75,7 +75,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
         {/* Top Header Statement with Geometric Balance Layout */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-12">
           <div className="max-w-2xl">
-            <span className="text-[11px] uppercase tracking-[0.2em] text-[#5A7869] mb-4 block font-medium">
+            <span className="text-[11px] uppercase tracking-[0.2em] text-[#185E43] mb-4 block font-medium">
               Academy Vision · Photography & Visual Arts
             </span>
 
@@ -84,12 +84,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
               className="text-4xl sm:text-5xl lg:text-6xl font-light text-[#2C2C2A] tracking-tight leading-[1.1] font-serif-title mb-6"
             >
               시선을 담는<br />
-              <span className="italic font-light text-[#4A6457]">유연한 감각</span>
+              <span className="italic font-light text-[#185E43]">유연한 감각</span>
             </h1>
 
             <p className="text-sm sm:text-base text-[#2C2C2A]/75 font-normal leading-relaxed max-w-xl mb-8">
               삼청동 고즈넉한 한옥과 자연광 갤러리 속에서 시작되는 사진의 미학.
-              기계적 기술을 넘어, 덜어냄의 미학과 정적인 파스텔 톤으로 나만의 시각적 언어를 구축합니다.
+              기계적 기술을 넘어, 덜어냄의 미학과 깊이 있는 색채 대비로 나만의 시각적 언어를 구축합니다.
             </p>
 
             {/* Geometric Action Buttons */}
@@ -105,7 +105,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
               <button
                 id="hero-btn-exhibition"
                 onClick={() => onNavigate('exhibitions')}
-                className="px-6 py-3.5 bg-[#E2ECE9] text-[#2C2C2A] text-[11px] uppercase tracking-widest font-medium border border-[#CBDCD6] hover:bg-[#D3E3DF] transition-all"
+                className="px-6 py-3.5 bg-[#D1EAE0] text-[#0D4530] text-[11px] uppercase tracking-widest font-medium border border-[#8CCDB3] hover:bg-[#BFE0D2] transition-all"
               >
                 Exhibition
               </button>
@@ -113,7 +113,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
               <button
                 id="hero-btn-consulting"
                 onClick={() => onNavigate('consulting')}
-                className="px-6 py-3.5 bg-[#F3E8EE] text-[#2C2C2A] text-[11px] uppercase tracking-widest font-medium border border-[#E5D2DC] hover:bg-[#E8D9E1] transition-all"
+                className="px-6 py-3.5 bg-[#FAD6DF] text-[#6E0D2C] text-[11px] uppercase tracking-widest font-medium border border-[#F0A2B9] hover:bg-[#F5BFCF] transition-all"
               >
                 Consulting
               </button>
@@ -126,39 +126,39 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
               onClick={() => setCurrentSlide(0)}
               className={`w-1/3 h-full flex-shrink-0 flex flex-col items-center justify-between p-3 border transition-all cursor-pointer ${
                 currentSlide === 0
-                  ? 'bg-[#E8EEF5] border-[#5C738E]'
-                  : 'bg-[#E8EEF5]/40 border-[#2C2C2A]/10 hover:border-[#5C738E]/50'
+                  ? 'bg-[#D1EAE0] border-[#185E43] text-[#0D4530]'
+                  : 'bg-[#D1EAE0]/50 border-[#185E43]/20 hover:border-[#185E43]'
               }`}
             >
-              <span className="text-[10px] uppercase tracking-wider font-mono text-[#5C738E]">01</span>
-              <span className="italic text-xs text-[#2C2C2A]/70 font-serif-title">Frame 01</span>
-              <span className="text-[9px] uppercase tracking-widest text-[#8A8882]">Sage Muted</span>
+              <span className="text-[10px] uppercase tracking-wider font-mono font-bold text-[#185E43]">01</span>
+              <span className="italic text-xs text-[#0D4530] font-serif-title font-medium">Frame 01</span>
+              <span className="text-[9px] uppercase tracking-widest text-[#0D4530]/70 font-semibold">Deep Emerald</span>
             </div>
 
             <div
               onClick={() => setCurrentSlide(1)}
               className={`w-1/3 h-full flex-shrink-0 flex flex-col items-center justify-between p-3 border transition-all cursor-pointer ${
                 currentSlide === 1
-                  ? 'bg-[#E2ECE9] border-[#5A7869]'
-                  : 'bg-[#E2ECE9]/40 border-[#2C2C2A]/10 hover:border-[#5A7869]/50'
+                  ? 'bg-[#FAD6DF] border-[#9B1D45] text-[#6E0D2C]'
+                  : 'bg-[#FAD6DF]/50 border-[#9B1D45]/20 hover:border-[#9B1D45]'
               }`}
             >
-              <span className="text-[10px] uppercase tracking-wider font-mono text-[#5A7869]">02</span>
-              <span className="italic text-xs text-[#2C2C2A]/70 font-serif-title">Frame 02</span>
-              <span className="text-[9px] uppercase tracking-widest text-[#8A8882]">Dusty Rose</span>
+              <span className="text-[10px] uppercase tracking-wider font-mono font-bold text-[#9B1D45]">02</span>
+              <span className="italic text-xs text-[#6E0D2C] font-serif-title font-medium">Frame 02</span>
+              <span className="text-[9px] uppercase tracking-widest text-[#6E0D2C]/70 font-semibold">Carmine Rose</span>
             </div>
 
             <div
               onClick={() => setCurrentSlide(2)}
               className={`w-1/3 h-full flex-shrink-0 flex flex-col items-center justify-between p-3 border transition-all cursor-pointer ${
                 currentSlide === 2
-                  ? 'bg-[#F3E8EE] border-[#8C6877]'
-                  : 'bg-[#F3E8EE]/40 border-[#2C2C2A]/10 hover:border-[#8C6877]/50'
+                  ? 'bg-[#D8E6F7] border-[#134B82] text-[#0A3158]'
+                  : 'bg-[#D8E6F7]/50 border-[#134B82]/20 hover:border-[#134B82]'
               }`}
             >
-              <span className="text-[10px] uppercase tracking-wider font-mono text-[#8C6877]">03</span>
-              <span className="italic text-xs text-[#2C2C2A]/70 font-serif-title">Frame 03</span>
-              <span className="text-[9px] uppercase tracking-widest text-[#8A8882]">Cerulean Look</span>
+              <span className="text-[10px] uppercase tracking-wider font-mono font-bold text-[#134B82]">03</span>
+              <span className="italic text-xs text-[#0A3158] font-serif-title font-medium">Frame 03</span>
+              <span className="text-[9px] uppercase tracking-widest text-[#0A3158]/70 font-semibold">Prussian Blue</span>
             </div>
           </div>
         </div>
@@ -193,7 +193,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
                   <div>
                     <div className="flex items-center gap-2 mb-2">
                       <span
-                        className="px-2.5 py-0.5 text-[10px] uppercase tracking-wider font-medium border border-white/20"
+                        className="px-2.5 py-0.5 text-[10px] uppercase tracking-wider font-semibold border border-black/10"
                         style={{ backgroundColor: slide.badgeBg, color: slide.paletteColor }}
                       >
                         {slide.paletteTag}
@@ -254,7 +254,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate, onOpenCons
                   key={s.id}
                   onClick={() => setCurrentSlide(idx)}
                   className={`h-1 transition-all duration-300 ${
-                    currentSlide === idx ? 'w-8 bg-[#5A7869]' : 'w-3 bg-[#D8D2C9] hover:bg-[#B5AEA4]'
+                    currentSlide === idx ? 'w-8 bg-[#185E43]' : 'w-3 bg-[#D8D2C9] hover:bg-[#B5AEA4]'
                   }`}
                   aria-label={`Go to slide ${idx + 1}`}
                 />
